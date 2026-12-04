@@ -1,2 +1,3 @@
-# xinjian-ide-test-public
-Synthetic XinJian Android IDE integration fixtures
+# XinJian IDE test fixtures
+
+Synthetic files for Android Git testing.
